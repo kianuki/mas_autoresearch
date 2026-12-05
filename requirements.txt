@@ -1,0 +1,17 @@
+# Python 3.10+ (проверено на 3.12)
+
+numpy==1.26.4
+scipy==1.12.0
+pandas==2.2.3
+pyarrow==19.0.1
+scikit-learn==1.5.2
+lightgbm==4.6.0
+xgboost==2.1.4
+catboost==1.2.8
+
+statsmodels==0.14.0
+category-encoders==2.6.4
+optuna==4.2.1
+
+langchain-openai==0.3.23
+langgraph==0.6.7

@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# данные задач и артефакты запусков
+data/
+pipeline_work/
+mas_work/
+submission.csv
+*.zip
